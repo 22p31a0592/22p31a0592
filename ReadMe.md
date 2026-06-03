@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am currently pursuing my bachelor's degree in the stream of Computer Science and Engineering at Aditya College of Engineering and Technology.<br><br>Aspiring Software Engineer with strong programming skills in Java and Python and a deep<br>interest in databases, backend systems, and distributed computing. Passionate about building<br>scalable and reliable applications <br>
+I am pursuing bachelor's degree in the stream of Computer Science and Engineering at Aditya College of Engineering and Technology.<br><br>Aspiring Software Engineer with strong programming skills in Java and Python and a deep<br>interest in databases, backend systems, and distributed computing. Passionate about building<br>scalable and reliable applications <br>
 
 
 ## 🌐 Socials:
